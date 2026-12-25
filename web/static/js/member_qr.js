@@ -1,4 +1,4 @@
-/* THE PY-LIB — member portal live QR countdown
+/* NeXLib — member portal live QR countdown
  *
  * The server renders <img id="memberQr"> for the CURRENT rotation window
  * plus the whole seconds-left. This file ticks that down, and when the

@@ -1,4 +1,4 @@
-/* THE PY-LIB — member badge scanner for the WebUI
+/* NeXLib — member badge scanner for the WebUI
  *
  * Camera via getUserMedia; QR decoding with the vendored jsQR 1.4.0
  * (Apache-2.0, (c) Cosmo Wolfe) in jsQR.js next to this file.

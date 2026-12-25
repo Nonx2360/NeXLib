@@ -1,4 +1,4 @@
-# web/app.py - Flask web UI for THE PY-LIB
+# web/app.py - Flask web UI for NeXLib
 import io
 import json
 import os

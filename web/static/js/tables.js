@@ -1,4 +1,4 @@
-/* THE PY-LIB — list-table engine for /books /members /history
+/* NeXLib — list-table engine for /books /members /history
  *
  * Backbone: jQuery 3.7.1 + DataTables 1.13.8 (both vendored), server-side
  * mode. The page ships a skeleton <table>; DataTables drives paging,

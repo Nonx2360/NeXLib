@@ -50,7 +50,7 @@ class LibraryApp(ctk.CTk):
 
         theme.register_fonts()
 
-        self.title("THE PY-LIB — ระบบห้องสมุดอัจฉริยะ")
+        self.title("NeXLib — ระบบห้องสมุดอัจฉริยะ")
         self.geometry("1180x740")
         self.minsize(1024, 640)
 
@@ -106,7 +106,7 @@ class LibraryApp(ctk.CTk):
         # Brand
         brand = ctk.CTkFrame(self.nav_frame, fg_color="transparent")
         brand.pack(fill="x", padx=20, pady=(24, 8))
-        ctk.CTkLabel(brand, text="THE PY-LIB",
+        ctk.CTkLabel(brand, text="NeXLib",
                      font=theme.font(22, bold=True, display=True),
                      text_color="#FFFFFF", anchor="w").pack(fill="x")
         ctk.CTkLabel(brand, text="ระบบห้องสมุดอัจฉริยะ", font=theme.font(12),

@@ -18,7 +18,7 @@ def _log_versions():
         import tkinter
         import customtkinter
         logger_mod.logger.info(
-            "THE PY-LIB desktop starting: python %s, tkinter %.2f, "
+            "NeXLib desktop starting: python %s, tkinter %.2f, "
             "customtkinter %s",
             sys.version.split()[0], tkinter.TkVersion,
             customtkinter.__version__)

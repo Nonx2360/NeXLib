@@ -1,4 +1,4 @@
-# THE PY-LIB — Design System: "ห้องอ่านหนังสือ" (Reading Room)
+# NeXLib — Design System: "ห้องอ่านหนังสือ" (Reading Room)
 
 One visual identity shared by the desktop app (CustomTkinter, `ui/theme.py`) and
 the web console (`web/static/style.css`). Grounded in this project's actual

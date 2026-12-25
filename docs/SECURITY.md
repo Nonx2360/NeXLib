@@ -1,7 +1,7 @@
-# THE PY-LIB — Security & Operations Guide
+# NeXLib — Security & Operations Guide
 
 This document is the single reference for everything security-related in
-THE PY-LIB: how secrets are stored, how QR payloads are encrypted, how the
+NeXLib: how secrets are stored, how QR payloads are encrypted, how the
 database is protected and migrated, how backups are taken and restored, and
 the runbooks an administrator is likely to need.
 

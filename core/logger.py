@@ -37,6 +37,6 @@ def setup_logger(debug: bool = False) -> logging.Logger:
     for h in root.handlers:
         h.setFormatter(logging.Formatter(fmt))
 
-    return logging.getLogger("PY-LIB")
+    return logging.getLogger("NeXLib")
 
 logger = setup_logger()

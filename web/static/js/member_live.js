@@ -1,4 +1,4 @@
-/* THE PY-LIB — member portal live updates over WebSocket
+/* NeXLib — member portal live updates over WebSocket
  *
  * Opens /member/ws and applies server-computed snapshots: the home-page
  * stat cards/counters, and on the module pages the table body itself.

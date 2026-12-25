@@ -30,7 +30,7 @@ class LoginView(ctk.CTkFrame):
 
         brand = ctk.CTkFrame(left, fg_color="transparent")
         brand.pack(pady=(70, 10), padx=44, anchor="w")
-        ctk.CTkLabel(brand, text="THE PY-LIB", font=theme.font(34, bold=True, display=True),
+        ctk.CTkLabel(brand, text="NeXLib", font=theme.font(34, bold=True, display=True),
                      text_color="#FFFFFF", anchor="w").pack(anchor="w")
         ctk.CTkLabel(brand, text="ระบบห้องสมุดอัจฉริยะ", font=theme.font(16),
                      text_color="#A4BCC9", anchor="w").pack(anchor="w", pady=(6, 0))

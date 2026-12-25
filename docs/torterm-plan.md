@@ -1,6 +1,6 @@
-# THE PY-LIB — Feature Expansion Implementation Plan
+# NeXLib — Feature Expansion Implementation Plan
 
-> **Goal:** Add four practical school-library workflows to THE PY-LIB without weakening its existing data-integrity, security, offline-first, and cross-interface architecture.
+> **Goal:** Add four practical school-library workflows to NeXLib without weakening its existing data-integrity, security, offline-first, and cross-interface architecture.
 >
 > **Priority order:** P0 Academic Year Migration → P0 Inventory Audit → P1 Self-Service Kiosk → P1 Book Reservation.
 >
@@ -22,7 +22,7 @@ Before changing code:
 
 ### Existing architecture to preserve
 
-THE PY-LIB currently has:
+NeXLib currently has:
 
 - A CustomTkinter desktop administration application.
 - A Flask administration web interface.

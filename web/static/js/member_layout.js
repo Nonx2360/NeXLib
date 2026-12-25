@@ -1,4 +1,4 @@
-/* THE PY-LIB — member portal layout: collapsible left sidebar
+/* NeXLib — member portal layout: collapsible left sidebar
  *
  * The hamburger button in the portal topbar folds the sidebar away on
  * wide screens (per-device choice remembered in localStorage) and opens

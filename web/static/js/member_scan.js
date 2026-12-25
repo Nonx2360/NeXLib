@@ -1,4 +1,4 @@
-/* THE PY-LIB — first-activation badge scanner (member pages)
+/* NeXLib — first-activation badge scanner (member pages)
  *
  * Camera via getUserMedia; QR decoding with the vendored jsQR 1.4.0.
  * Mirrors web/static/js/scan.js but targets the member pages: on a read

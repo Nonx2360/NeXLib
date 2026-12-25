@@ -1,6 +1,6 @@
 <div align="center">
 
-# THE PY-LIB
+# NeXLib
 
 **A complete school-library management system — desktop app, staff web UI, and a self-service member portal**
 AES-256-GCM encrypted identity QR (including time-limited rotating tickets) • atomic borrowing • 198 tests + CI
@@ -15,7 +15,7 @@ AES-256-GCM encrypted identity QR (including time-limited rotating tickets) • 
 
 ---
 
-THE PY-LIB is a library platform built for a real school media center: staff run members, books and circulations from a desktop app or a web UI, while students get a **member portal** where they check their own loans and display a **rotating, time-limited QR identity** instead of relying on one static plastic card forever. Every layer — cryptography, permissions, transactions — is designed together and covered by a security-regression suite that runs in CI.
+NeXLib is a library platform built for a real school media center: staff run members, books and circulations from a desktop app or a web UI, while students get a **member portal** where they check their own loans and display a **rotating, time-limited QR identity** instead of relying on one static plastic card forever. Every layer — cryptography, permissions, transactions — is designed together and covered by a security-regression suite that runs in CI.
 
 ## Contents
 
@@ -265,7 +265,7 @@ CI (GitHub Actions) runs three independent jobs on every push/PR:
 ## Project structure
 
 ```
-THE-PY-LIB/
+NeXLib/
 ├── main.py                      # Entry point (--debug flag)
 ├── app.py                       # LibraryApp shell + navigation controller
 ├── legacy_main.py               # Original monolith (preserved for rollback)

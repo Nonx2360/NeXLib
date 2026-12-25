@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}หน้าสมาชิก — THE PY-LIB{% endblock %}</title>
+    <title>{% block title %}หน้าสมาชิก — NeXLib{% endblock %}</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     {% block head %}{% endblock %}
 </head>
@@ -17,7 +17,7 @@
         <div class="brand-icon" style="display:none">
             <svg width="24" height="24"><use href="#icon-book-open"/></svg>
         </div>
-        <span class="member-brand-text">THE PY-LIB<small>หน้าสมาชิก</small></span>
+        <span class="member-brand-text">NeXLib<small>หน้าสมาชิก</small></span>
     </a>
     {%- endmacro %}
     <div class="member-shell" id="memberShell">
@@ -42,7 +42,7 @@
                     <svg width="16" height="16" aria-hidden="true"><use href="#icon-book"/></svg> การจองหนังสือ
                 </a>
             </nav>
-            <p class="member-sidebar-foot">ระบบห้องสมุด THE PY-LIB</p>
+            <p class="member-sidebar-foot">ระบบห้องสมุด NeXLib</p>
         </aside>
         <div class="member-backdrop" id="memberBackdrop"></div>
         {% endif %}
@@ -85,7 +85,7 @@
                 {% block member_content %}{% endblock %}
             </main>
             <footer class="member-foot">
-                ระบบห้องสมุด THE PY-LIB — หน้านี้ใช้ตรวจสถานะและแสดง QR ของตัวเองเท่านั้น
+                ระบบห้องสมุด NeXLib — หน้านี้ใช้ตรวจสถานะและแสดง QR ของตัวเองเท่านั้น
             </footer>
         </div>
     </div>

@@ -1,4 +1,4 @@
-jsQR 1.4.0 — vendored dependency for THE PY-LIB web scanner
+jsQR 1.4.0 — vendored dependency for NeXLib web scanner
 ===========================================================
 
 Source:   https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js

@@ -5,7 +5,7 @@ locally (school LAN / offline-friendly). Source: cdn.jsdelivr.net or the
 upstream CDN at download time. Update deliberately: change the pinned version,
 re-download, and note it here.
 
-| File | Package | Version | License | Purpose in THE PY-LIB |
+| File | Package | Version | License | Purpose in NeXLib |
 |---|---|---|---|---|
 | `alpine.min.js` | alpinejs | 3.17.5 | MIT | light reactive state (borrow lock notes) |
 | `jquery.min.js` | jquery | 3.7.1 | MIT | DOM engine for DataTables (list tables) |

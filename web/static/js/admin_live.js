@@ -1,4 +1,4 @@
-/* THE PY-LIB — admin live updates over WebSocket
+/* NeXLib — admin live updates over WebSocket
  *
  * Tiny client for /admin/ws: the server only says WHICH feed topics
  * changed (borrow_log, books, members, access_log — see web/live.py);

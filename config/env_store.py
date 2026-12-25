@@ -47,7 +47,7 @@ def _read_env_file(path):
 
 def _write_env_file(path, values):
     lines = [
-        "# THE PY-LIB secrets — DO NOT COMMIT THIS FILE (kept in .gitignore).",
+        "# NeXLib secrets — DO NOT COMMIT THIS FILE (kept in .gitignore).",
         "# If SECRET_PASSPHRASE ever changes, run tools/rotate_qr_key.py afterwards:",
         "# stored QR payloads must be re-encrypted, see docs/SECURITY.md.",
         "",

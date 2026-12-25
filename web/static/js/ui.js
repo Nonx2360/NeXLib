@@ -1,4 +1,4 @@
-/* THE PY-LIB — shared browser helpers for the WebUI
+/* NeXLib — shared browser helpers for the WebUI
  *
  * Works with the vendored stack loaded in base.html, in this exact order:
  *   sweetalert2 → ui.js (this file) → [page scripts: jQuery + DataTables]

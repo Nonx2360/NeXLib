@@ -1,4 +1,4 @@
-# THE PY-LIB — Python >= 3.10
+# NeXLib — Python >= 3.10
 # Pinned to versions verified against this codebase on Windows / Python 3.10.
 # Excel (.xlsx) I/O needs openpyxl; PDF viewing needs pymupdf.
 # Pillow: the 13.x CVE fixes require Python >= 3.11, so 3.11+ environments
