@@ -3,9 +3,9 @@
 # NeXLib
 
 **ระบบจัดการห้องสมุดโรงเรียนแบบครบวงจร — แอปเดสก์ท็อป, เว็บสำหรับผู้ดูแล, หน้าสมาชิก และตู้บริการตนเอง (Kiosk)**
-QR ประจำตัวเข้ารหัสด้วย AES-256-GCM (รองรับตั๋วหมุนเวียนแบบมีอายุ) • ยืม-คืนแบบ atomic • จองหนังสือ (ระบบคิว/ข้อเสนอ) • ย้ายปีการศึกษา • ตรวจนับสต็อก • 233 เทสเคส + CI
+QR ประจำตัวเข้ารหัสด้วย AES-256-GCM (รองรับตั๋วหมุนเวียนแบบมีอายุ) - ยืม-คืนแบบ - atomic - จองหนังสือ (ระบบคิว/ข้อเสนอ) - ย้ายปีการศึกษา - ตรวจนับสต็อก - 233 เทสเคส + CI
 
-[![CI](https://github.com/Nonx2360/The-PY-LIB-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/Nonx2360/The-PY-LIB-Project/actions/workflows/ci.yml)
+[![CI](https://github.com/Nonx2360/NeXLib/actions/workflows/ci.yml/badge.svg)](https://github.com/Nonx2360/NeXLib/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-306998?logo=python&logoColor=FFD43B)
 ![Platform](https://img.shields.io/badge/Desktop-Windows%2010%2B-0078D6?logo=windows&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-233%20passing-2EA44F)
@@ -435,7 +435,7 @@ NeXLib/
 - [x] ตรวจนับหนังสือ (Inventory Audit) — กระทบยอด, แยกกำลังยืมจากขาดหาย, รายงาน/จัดการความคลาดเคลื่อน
 - [x] การจองหนังสือ (Book Reservation) — คิว FIFO, ข้อเสนอพร้อมหมดเวลา, รับ/ยืมจริงอย่างชัดเจน (ไม่มีการยืมอัตโนมัติ)
 
-พบบั๊กหรือมีข้อเสนอแนะอะไร เปิด [issue](https://github.com/Nonx2360/The-PY-LIB-Project/issues) ได้เลย
+พบบั๊กหรือมีข้อเสนอแนะอะไร เปิด [issue](https://github.com/Nonx2360/NeXLib/issues) ได้เลย
 
 ## การมีส่วนร่วม
 
