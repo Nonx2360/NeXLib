@@ -1,6 +1,7 @@
 # app.py - LibraryApp shell + navigation controller
 import time
 import tkinter
+from pathlib import Path
 
 import customtkinter as ctk
 
@@ -51,6 +52,8 @@ class LibraryApp(ctk.CTk):
         theme.register_fonts()
 
         self.title("NeXLib — ระบบห้องสมุดอัจฉริยะ")
+        icon_path = Path(__file__).resolve().parent / "assets" / "logos" / "nexlib.ico"
+        self.iconbitmap(str(icon_path))
         self.geometry("1180x740")
         self.minsize(1024, 640)
 
